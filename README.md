@@ -5,6 +5,7 @@ To run main.py specifically in VScode, first open the folder where main.py was s
 Live APP link: https://majorwise-grade-garden.lovable.app
 
 Testing from APP
+
 #1 input = Major(Law), Courses & Scores( FDE(80), WOC(60), Caculus(75)), output = Average Score (71.66666666666667) Verdict: Pass with merit. Congratulation
 
 #2 input = Major(ART) output =  Invalid major
