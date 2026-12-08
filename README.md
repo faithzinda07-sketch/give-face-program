@@ -6,9 +6,13 @@ Live APP link: https://majorwise-grade-garden.lovable.app
 
 Testing from APP
 #1 input = Major(Law), Courses & Scores( FDE(80), WOC(60), Caculus(75)), output = Average Score (71.66666666666667) Verdict: Pass with merit. Congratulation
+
 #2 input = Major(ART) output =  Invalid major
+
 #3 input = Major(Computer Science), Courses & Scores (FDE(105)) output = Score must be between 0 and 100
+
 #4 input = Major(Law), Courses & Scores( FDE(31), WOC(42), Caculus(49)) output =  Average Score (40.66666666666664) Verdict: Fail. Keep pushing and try again
+
 #5 input =  Major( Business Adminstration), Courses & Scores ( FDE(80), WOC(95), CS_111(98)) output = Average Score (91.0) Verdict: Pass with distinction. Congratulations
 
 When a major that is not part of the majors the apps takes is entered it outputs "invalid major" and one cannot proceed until they put a valid one. If a score is above 100 or below 0 the output is "score must be between 0 and 100" and one cannot proceed to input another course until they put a valid score.
