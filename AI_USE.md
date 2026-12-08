@@ -1,4 +1,5 @@
 Platform used:Lovable
+
 Prompt 1:
 Hey, below is my Python program. Build a simple, mobile-friendly web page that does exactly the same thing. Keep every rule, number and condition from my code the same. Don't add new features. " Pasted my code"
 
