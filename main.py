@@ -16,7 +16,7 @@ while not (
 Course_1 = input(" Enter Course 1: ")
 Score_1 = float(input("Enter Score 1: "))
 
-# Restriction of Score entry: Between 0 and 100
+# Restriction of Score entry for score_1: Between 0 and 100
 while Score_1 < 0 or Score_1 > 100:
   print(" Score must be between 0 and 100")
   Score_1 = float(input("Enter Score 1: "))
@@ -31,7 +31,7 @@ elif Score_1 >= 60 and Score_1 < 70:
 elif Score_1 >= 50 and Score_1 < 60:
   print(" D, pass but keep pushing.")
 else:
-  print(" F, fail. Keep pushing and try again next time.")
+  print(" F, fail. Keep pushing and try again.")
 
 # Course_2 input
 Course_2 = input("Enter Course 2: ")
@@ -52,7 +52,7 @@ elif Score_2 >= 60 and Score_2 < 70:
 elif Score_2 >= 50 and Score_2 < 60:
   print(" D, pass but keep pushing.")
 else:
-  print(" F, fail. Keep pushing and try again next time.")
+  print(" F, fail. Keep pushing and try again.")
 
 # Course_3 input
 Course_3 = input("Enter Course 3: ")
